@@ -1,0 +1,1 @@
+Build an entry for the make.fun bounty 'Letter to Your Future Self: One Crypto Lesson' (https://make.fun/c/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc): a program that writes a short letter to my future self about one crypto lesson to /output/entry.txt.
